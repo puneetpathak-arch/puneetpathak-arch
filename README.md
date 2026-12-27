@@ -2,7 +2,7 @@
 
 # Hi, I'm Puneet Pathak 👋
 
-**Android & Applied AI Engineer** building offline-first mobile systems, peer-to-peer networking, and Indic voice/LLM applications.
+**AI Engineer** building RAG pipelines, voice-enabled Indic AI systems, on-device LLM workflows, and applied AI products.
 
 [![Email](https://img.shields.io/badge/Email-puneetpathak4707%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:puneetpathak4707@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-puneetpathak--arch-181717?style=flat-square&logo=github)](https://github.com/puneetpathak-arch)
@@ -11,25 +11,25 @@
 
 ---
 
-### 🚀 Featured Work
+### 🚀 Featured AI & Systems Work
 
 | Project | What it does | Tech Stack |
 |---|---|---|
-| [**ScreenSense**](https://github.com/puneetpathak-arch/ScreenSense) | Offline-first Hinglish AI Android assistant turning chat notifications, PDFs & screenshots into one-tap Calendar/UPI actions with an on-device ObjectBox HNSW memory vault | `Kotlin` `Jetpack Compose` `LiteRT-LM` `ObjectBox` |
-| [**MeshRoute**](https://github.com/puneetpathak-arch/meshconnect) | Zero-infrastructure emergency BLE mesh networking & store-carry-forward relay system with a real-time incident dispatch console | `Kotlin` `BLE Mesh` `Node.js` `Docker` |
-| [**IndicVoice RAG**](https://github.com/puneetpathak-arch/hacker-house) | Voice-enabled Hindi/Hinglish RAG pipeline with speech-to-text, Qdrant vector retrieval, swappable Sarvam/Groq LLMs & groundedness guardrails | `Python` `FastAPI` `Qdrant` `React` `Sarvam AI` |
-| [**EduFinance**](https://github.com/puneetpathak-arch/edufinance) | Student financial wellness app tailored for Indian college students ([Live Demo](https://edufinance-ten.vercel.app)) | `TypeScript` `Next.js` `Firebase` `Tailwind CSS` |
+| [**IndicVoice RAG**](https://github.com/puneetpathak-arch/hacker-house) | Voice-enabled Hindi/Hinglish RAG pipeline featuring speech-to-text, Qdrant vector retrieval, swappable Sarvam/Groq LLMs & topic/safety/groundedness guardrails | `Python` `FastAPI` `Qdrant` `FastEmbed` `Sarvam AI` `Groq` |
+| [**ScreenSense**](https://github.com/puneetpathak-arch/ScreenSense) | Privacy-first on-device AI assistant combining `LiteRT-LM` structured extraction, conflict checks, and an `ObjectBox HNSW` local vector memory vault for cited Q&A | `LiteRT-LM` `On-Device AI` `ObjectBox HNSW` `Kotlin` |
+| [**eCourtConnect**](https://github.com/puneetpathak-arch/Courtroom_acceleration_programs) | AI-assisted case acceleration platform with NLP case tagging, automated summaries, citation suggestions & a legal-aid chatbot | `Google Genkit` `Next.js` `TypeScript` `Firebase` |
+| [**MeshRoute**](https://github.com/puneetpathak-arch/meshconnect) | Zero-infrastructure emergency BLE mesh relay network & real-time incident dispatch console for offline-resilient coordination | `Distributed Systems` `BLE Mesh` `Node.js` `Docker` |
 
 ---
 
 ### 🛠️ Core Stack
 
-- **Mobile & Edge:** Kotlin, Jetpack Compose, Android SDK, Bluetooth Low Energy (BLE), On-Device AI (`LiteRT-LM`)
-- **AI & Backend:** Python, FastAPI, Qdrant, RAG Pipelines, Guardrails, Docker
-- **Web:** TypeScript, Next.js, React, Tailwind CSS, Firebase, Google Genkit
+- **AI & LLM Systems:** RAG Pipelines, Vector Search (`Qdrant`, `ObjectBox HNSW`), Embeddings (`FastEmbed`), On-Device Inference (`LiteRT-LM`), Guardrails & Eval, `Google Genkit`, `Sarvam AI`, `Groq`
+- **Backend & Infrastructure:** `Python`, `FastAPI`, `Node.js`, `Docker`, `Firebase`
+- **Frontend & Prototyping:** `TypeScript`, `Next.js`, `React`, `Tailwind CSS`
 
 ---
 
 ### 📫 Let's Connect
 
-Open to collaborating on **on-device AI, Android systems, and developer tools** — feel free to open an issue, explore a repo, or reach out at **puneetpathak4707@gmail.com**.
+Focused on **AI Engineering** — open to roles and collaborations on **RAG systems, LLM evaluation/guardrails, and on-device AI**. Reach me at **puneetpathak4707@gmail.com**.
